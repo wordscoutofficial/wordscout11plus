@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="WordScout and SpellScout — 11+ vocabulary and spelling books for ages 7 to 11. By Patricia Andreev. Available on Amazon.">
+  <meta name="description" content="WordScout 11+ vocabulary notebook and the upcoming Maths Scout notebook for ages 7 to 11. By Patricia Andreev. Available on Amazon.">
   <title>The Books | WordScout11Plus</title>
   <link rel="stylesheet" href="styles.css" />
   <link rel="icon" href="favicon.ico" type="image/x-icon" />
@@ -161,6 +161,8 @@
       .brand a { display: none; }
     }
   </style>
+  <link rel="stylesheet" href="site.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,500;1,500&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 </head>
 <body>
 
@@ -176,12 +178,9 @@
 
   <nav class="nav-bar" aria-label="Main navigation">
     <a href="index.html">Home</a>
+    <a href="sessions.html">Sessions</a>
     <a href="books.html" class="active">Books</a>
     <a href="quiz.html">Quiz</a>
-    <a href="funfacts.html">Fun Facts</a>
-    <a href="explanation.html">Learn</a>
-    <a href="glossary.html">Glossary</a>
-    <a href="resources.html">Resources</a>
     <a href="contact.html">Contact</a>
   </nav>
 
@@ -189,7 +188,7 @@
     <div class="wrap">
       <p class="eyebrow">Our publications</p>
       <h1 class="page-title">The Books</h1>
-      <p class="page-lead">Two companion volumes designed to work together. One to build vocabulary, one to practise spelling.</p>
+      <p class="page-lead">Notebooks for daily 11+ practice, with a Maths Scout notebook coming soon.</p>
     </div>
   </div>
 
@@ -225,26 +224,26 @@
         </div>
       </div>
 
-      <div class="book-entry" id="spellscout">
+      <div class="book-entry maths-entry" id="mathsscout">
         <div class="book-cover-wrap">
-          <img class="book-entry-img" src="misspell-cover.jpg" alt="SpellScout Spelling Notebook cover">
+          <div class="maths-cover" style="width:100%;height:260px;font-size:1.8rem"><span>Maths<br>Scout</span><small>Coming soon</small></div>
         </div>
         <div class="book-entry-info">
-          <p class="eyebrow">Spelling</p>
-          <h2>SpellScout</h2>
-          <p class="book-subtitle">KS2, Age 7 to 11 — 11+ Spelling Notebook</p>
+          <span class="coming-soon-badge">Coming soon</span>
+          <p class="eyebrow">Maths</p>
+          <h2>Maths Scout</h2>
+          <p class="book-subtitle">Years 4 to 6 — 11+ Maths Notebook</p>
           <p class="book-description">
-            A focused spelling notebook to record frequently misspelled words, track progress, and revisit
-            over time. The act of writing things down reinforces memory far more effectively than reading alone.
-            SpellScout gives children a dedicated place to catch their mistakes and turn them into strengths.
+            The companion notebook to our live Maths Scout sessions: 32 lessons covering a school year,
+            with fast mental-maths drills on every page and a progress tracker to celebrate improvement.
           </p>
           <ul class="book-features">
-            <li>Space to record and revisit 200+ tricky words</li>
-            <li>Structured for active recall rather than passive re-reading</li>
-            <li>Clear, distraction-free layout</li>
-            <li>Works as a standalone or alongside WordScout</li>
+            <li>100 pages: 32 lessons, two pages of worksheets per lesson</li>
+            <li>100 mental-maths questions per drill page</li>
+            <li>Progress tracker and squared note pages</li>
+            <li>Non-calculator, for GL Assessment and SATs</li>
           </ul>
-          <a class="btn-amazon" href="https://www.amazon.co.uk/SpellScout-Notebook-Exam-Preparation-Words-Even/dp/B0FDVJ6FHZ" target="_blank" rel="noopener">Buy on Amazon</a>
+          <p style="font-size:.9rem;color:#4b5563;">Launching with our Maths Scout sessions in January 2027. Join our WhatsApp group to hear when it's on Amazon.</p>
         </div>
       </div>
 
@@ -255,5 +254,6 @@
     <p>© 2026 <strong>WordScout11Plus</strong>. All rights reserved. By Patricia Andreev · <a href="https://www.youtube.com/@wordscout11plus" target="_blank" rel="noopener" style="color:#14c4ca;text-decoration:none;font-weight:600;">YouTube ↗</a></p>
   </footer>
 
+  <script src="script.js"></script>
 </body>
 </html>
