@@ -7,7 +7,7 @@
   bar.setAttribute('aria-label', 'Announcement');
   bar.innerHTML =
     '<span><strong>Maths Scout sessions coming soon!</strong> Free taster on Monday 4 January 2027.</span>' +
-    '<a href="maths.html">Find out more</a>' +
+    '<a href="maths">Find out more</a>' +
     '<button type="button" aria-label="Close announcement">&times;</button>';
   bar.querySelector('button').addEventListener('click', function () {
     sessionStorage.setItem('ws-banner-closed', '1');
