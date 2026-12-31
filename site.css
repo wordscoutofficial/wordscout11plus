@@ -196,3 +196,16 @@ footer a { color: var(--yellow) !important; }
 .flow li::before { content: counter(f); position: absolute; left: 0; top: 0; width: 38px; height: 38px; border-radius: 50%; background: var(--yellow); color: var(--teal-dark); font-weight: 700; display: flex; align-items: center; justify-content: center; border: 2.5px solid var(--line); }
 .flow b { color: var(--teal-dark); }
 @media (max-width: 800px) { .reviews { grid-template-columns: 1fr; } }
+
+/* Header: logo left, menu right on desktop, one tidy sticky bar */
+.site-head { position: sticky; top: 0; z-index: 50; background: var(--paper); border-bottom: 2px solid var(--line); display: flex; align-items: center; justify-content: space-between; gap: 20px; padding: 10px clamp(18px, 4vw, 40px); }
+.site-head .brand { padding: 0; background: none; flex-shrink: 0; }
+.site-head .nav-bar { position: static; padding: 0; background: none; justify-content: flex-end; flex-wrap: wrap; gap: 4px; margin: 0; }
+.brand-logo-img { width: 48px !important; height: 48px !important; image-rendering: auto; }
+@media (max-width: 900px) {
+  .site-head { flex-direction: column; align-items: stretch; gap: 6px; padding: 8px 10px; }
+  .site-head .brand { justify-content: center; }
+  .site-head .nav-bar { justify-content: center; }
+  .nav-bar a { padding: 6px 12px; font-size: .85rem; }
+}
+@media (max-width: 900px) { .site-head { position: static; } }
